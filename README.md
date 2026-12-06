@@ -1,4 +1,3 @@
-![Header](https://1.gravatar.com/avatar/da43ec96ae0ea0a089f147c57e20818e9067658a88cfedc5b94088f5f59198a6?size=512)
 
 # Hi there, I'm Eray! 👋
 
